@@ -1,1 +1,2 @@
 # Alterações pelo amido na dieta: uma reanálise quantitativa da microbiota fecal equina
+A importância da alimentação de um animal vai além da questão nutricional. Uma dieta inadequada pode trazer alterações no comportamento. Um estudo selecionou 10 pôneis, de modo que uma metade recebeu uma dieta rica em amido e outra rica em fibras para a outra. Os dois grupos apresentaram diferenças comportamentais e variações na microbiota fecal. 
